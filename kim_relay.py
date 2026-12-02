@@ -12,7 +12,8 @@ their content and are never overwritten, and the manifest lives in git rather th
 release asset: replacing a release asset leaves its URL answering 404 for a while. Fields that fail are retried in a few rounds within
 the run and again by the next run. A cycle is marked "complete" once every lead has every
 field; the app shows only complete cycles, so it never has to ask KMA itself. Cycles from
-the newest down to the newest complete one are kept (at most three).
+the newest down to the newest complete one are kept (at most three); the release of a cycle
+dropped from the manifest is deleted only a run later (RETIRE_GRACE_MINUTES).
 
 A bundle ("KIMR") holds the 47 fields of one lead -- height, temperature, wind and
 relative humidity on 9 pressure levels, MSLP and surface pressure -- on every third point of the app's 721x601
@@ -79,6 +80,11 @@ MANIFEST_BRANCHES = {"manifest.json": "manifest-kim", "gfs-manifest.json": "mani
 # Manifests read from the old release asset, to be pushed to their branch once.
 UNMIGRATED = set()
 KEEP_CYCLES = 3
+# A cycle dropped from the manifest keeps its release this long: an app can hold a manifest a
+# few minutes old (its own 2 min, raw.githubusercontent.com's ~5 min) and would get 404 for
+# files still listed there (seen 2026-12-02). Runs come every 30 min, so the release goes in
+# the first run after this.
+RETIRE_GRACE_MINUTES = 20
 WORKERS = 6
 # A stalled KMA request usually answers at once when sent again, so attempts start short.
 ATTEMPT_TIMEOUTS = (8, 15, 30, 45)
@@ -591,7 +597,11 @@ def newest_complete(manifest):
 
 
 def drop_old_cycles(manifest, dry_run):
-    """Keep the cycles from the newest down to the newest complete one (the one the app shows)."""
+    """Keep the cycles from the newest down to the newest complete one (the one the app shows).
+
+    A cycle dropped here only leaves the manifest; its release is deleted by a later call,
+    RETIRE_GRACE_MINUTES on, once no app can still hold a manifest that lists it. True if the
+    manifest changed (to be published)."""
     ordered = sorted(manifest["cycles"], key=lambda c: c["cycle"], reverse=True)
     keep = []
     for entry in ordered:
@@ -599,10 +609,22 @@ def drop_old_cycles(manifest, dry_run):
         if entry.get("complete"):
             break
     keep = keep[:KEEP_CYCLES]
+    now = datetime.now(timezone.utc)
+    retired = manifest.setdefault("retired", [])
+    changed = False
     for entry in ordered:
-        if entry not in keep and not dry_run:
-            gh("release", "delete", entry["tag"], "--yes", "--cleanup-tag", check=False)
+        if entry not in keep and all(item["tag"] != entry["tag"] for item in retired):
+            retired.append({"tag": entry["tag"], "since": now.isoformat(timespec="seconds")})
+            changed = True
     manifest["cycles"] = keep
+    for item in list(retired):
+        if now - datetime.fromisoformat(item["since"]) < timedelta(minutes=RETIRE_GRACE_MINUTES):
+            continue
+        if not dry_run:
+            gh("release", "delete", item["tag"], "--yes", "--cleanup-tag", check=False)
+        retired.remove(item)
+        changed = True
+    return changed
 
 
 # ------------------------------------------------------------------ main
@@ -741,6 +763,9 @@ def main():
         # Leads asked for by name are fetched even if past.
         log("published %d lead(s)" % run(key, manifest, cycle, leads, out_dir, args.dry_run, args.time_budget,
                                          skip_past=not args.leads))
+        # Releases of cycles retired by an earlier run, when this one published nothing.
+        if drop_old_cycles(manifest, args.dry_run):
+            publish_kim(manifest, out_dir, [], args.dry_run)
         log("KMA volume today: %.2f GB" % (USAGE["bytes"] / 1e9))
     finally:
         if not args.out:

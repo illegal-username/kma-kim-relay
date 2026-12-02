@@ -165,6 +165,9 @@ def main():
             # Newest first: a cycle NOMADS does not have yet gives way to the one before.
             if run(manifest, cycle, leads, out_dir, args.dry_run, started, args.time_budget):
                 break
+        # Releases of cycles retired by an earlier run, when this one published nothing.
+        if drop_old_cycles(manifest, args.dry_run):
+            publish(manifest, out_dir, [], args.dry_run, name=MANIFEST)
     finally:
         if not args.out:
             shutil.rmtree(out_dir, ignore_errors=True)
