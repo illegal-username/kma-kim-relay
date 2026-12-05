@@ -1,0 +1,110 @@
+{
+ "format": 1,
+ "attribution": "출처: 기상청 (KIM 전구모델 KIMG/NE57, 기상청 API허브 수치모델 자료). kma-kim-relay에서 재가공: 동아시아 영역을 1/12° 격자에서 3칸 간격(0.25°)으로 추출하고 16비트로 양자화해 압축했습니다. 원자료와 다르며 공식 예보가 아닙니다.",
+ "cycles": [
+  {
+   "cycle": "2026120506",
+   "tag": "kim-2026120506",
+   "first": 6,
+   "leads": {
+    "6": {
+     "file": "kim-2026120506-f006-130192cc.kimr",
+     "bytes": 2082879,
+     "missing": [],
+     "fields": 47
+    },
+    "9": {
+     "file": "kim-2026120506-f009-14d83878.kimr",
+     "bytes": 2104822,
+     "missing": [],
+     "fields": 47
+    },
+    "12": {
+     "file": "kim-2026120506-f012-8d4e545c.kimr",
+     "bytes": 2119494,
+     "missing": [],
+     "fields": 47
+    },
+    "18": {
+     "file": "kim-2026120506-f018-16c9bf00.kimr",
+     "bytes": 2132323,
+     "missing": [],
+     "fields": 47
+    },
+    "21": {
+     "file": "kim-2026120506-f021-eb96aacb.kimr",
+     "bytes": 2136133,
+     "missing": [],
+     "fields": 47
+    },
+    "24": {
+     "file": "kim-2026120506-f024-c0ba3f91.kimr",
+     "bytes": 2134980,
+     "missing": [],
+     "fields": 47
+    },
+    "27": {
+     "file": "kim-2026120506-f027-c897b73c.kimr",
+     "bytes": 2135649,
+     "missing": [],
+     "fields": 47
+    },
+    "30": {
+     "file": "kim-2026120506-f030-1d82f858.kimr",
+     "bytes": 2146036,
+     "missing": [],
+     "fields": 47
+    },
+    "33": {
+     "file": "kim-2026120506-f033-958cf44e.kimr",
+     "bytes": 2158531,
+     "missing": [],
+     "fields": 47
+    },
+    "36": {
+     "file": "kim-2026120506-f036-8d3190bf.kimr",
+     "bytes": 2166523,
+     "missing": [],
+     "fields": 47
+    },
+    "39": {
+     "file": "kim-2026120506-f039-73567325.kimr",
+     "bytes": 2169245,
+     "missing": [],
+     "fields": 47
+    },
+    "42": {
+     "file": "kim-2026120506-f042-fb9c0d0d.kimr",
+     "bytes": 2165609,
+     "missing": [],
+     "fields": 47
+    },
+    "45": {
+     "file": "kim-2026120506-f045-474cb3d7.kimr",
+     "bytes": 2162287,
+     "missing": [],
+     "fields": 47
+    },
+    "48": {
+     "file": "kim-2026120506-f048-fa0cd283.kimr",
+     "bytes": 2159344,
+     "missing": [],
+     "fields": 47
+    },
+    "15": {
+     "file": "kim-2026120506-f015-9b15b5b1.kimr",
+     "bytes": 2127557,
+     "missing": [],
+     "fields": 47
+    }
+   },
+   "complete": true
+  }
+ ],
+ "updated": "2026-12-05T10:47:16+00:00",
+ "usage": {
+  "day": "2026-12-05",
+  "bytes": 3666401268
+ },
+ "retired": []
+}
