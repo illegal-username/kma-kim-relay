@@ -1,0 +1,100 @@
+{
+ "format": 1,
+ "attribution": "NOAA/NCEP GFS 0.25° (public domain). NOMADS grib filter에서 동아시아 영역(100–160°E, 5–55°N)을 받아 그대로 올린 GRIB2입니다. NOAA가 이 저장소나 앱을 보증하지 않습니다.",
+ "cycles": [
+  {
+   "cycle": "2026120506",
+   "tag": "gfs-2026120506",
+   "leads": {
+    "0": {
+     "file": "gfs-2026120506-f000-v1.grib2",
+     "bytes": 3714529,
+     "missing": []
+    },
+    "3": {
+     "file": "gfs-2026120506-f003-v1.grib2",
+     "bytes": 3756914,
+     "missing": []
+    },
+    "6": {
+     "file": "gfs-2026120506-f006-v1.grib2",
+     "bytes": 3732694,
+     "missing": []
+    },
+    "9": {
+     "file": "gfs-2026120506-f009-v1.grib2",
+     "bytes": 3672144,
+     "missing": []
+    },
+    "12": {
+     "file": "gfs-2026120506-f012-v1.grib2",
+     "bytes": 3678199,
+     "missing": []
+    },
+    "15": {
+     "file": "gfs-2026120506-f015-v1.grib2",
+     "bytes": 3660034,
+     "missing": []
+    },
+    "18": {
+     "file": "gfs-2026120506-f018-v1.grib2",
+     "bytes": 3672144,
+     "missing": []
+    },
+    "21": {
+     "file": "gfs-2026120506-f021-v1.grib2",
+     "bytes": 3666089,
+     "missing": []
+    },
+    "24": {
+     "file": "gfs-2026120506-f024-v1.grib2",
+     "bytes": 3672144,
+     "missing": []
+    },
+    "27": {
+     "file": "gfs-2026120506-f027-v1.grib2",
+     "bytes": 3666089,
+     "missing": []
+    },
+    "30": {
+     "file": "gfs-2026120506-f030-v1.grib2",
+     "bytes": 3569209,
+     "missing": []
+    },
+    "33": {
+     "file": "gfs-2026120506-f033-v1.grib2",
+     "bytes": 3666089,
+     "missing": []
+    },
+    "36": {
+     "file": "gfs-2026120506-f036-v1.grib2",
+     "bytes": 3538934,
+     "missing": []
+    },
+    "39": {
+     "file": "gfs-2026120506-f039-v1.grib2",
+     "bytes": 3532879,
+     "missing": []
+    },
+    "42": {
+     "file": "gfs-2026120506-f042-v1.grib2",
+     "bytes": 3532879,
+     "missing": []
+    },
+    "45": {
+     "file": "gfs-2026120506-f045-v1.grib2",
+     "bytes": 3526824,
+     "missing": []
+    },
+    "48": {
+     "file": "gfs-2026120506-f048-v1.grib2",
+     "bytes": 3484439,
+     "missing": []
+    }
+   },
+   "complete": true
+  }
+ ],
+ "updated": "2026-12-05T10:17:15+00:00",
+ "retired": []
+}
