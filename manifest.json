@@ -1,0 +1,190 @@
+{
+ "format": 1,
+ "attribution": "출처: 기상청 (KIM 전구모델 KIMG/NE57, 기상청 API허브 수치모델 자료). kma-kim-relay에서 재가공: 동아시아 영역을 1/12° 격자에서 3칸 간격(0.25°)으로 추출하고 16비트로 양자화해 압축했습니다. 원자료와 다르며 공식 예보가 아닙니다.",
+ "cycles": [
+  {
+   "cycle": "2026122518",
+   "tag": "kim-2026122518",
+   "first": 6,
+   "leads": {
+    "6": {
+     "file": "kim-2026122518-f006-cb1dd01a.kimr",
+     "bytes": 2180843,
+     "missing": [],
+     "fields": 47
+    },
+    "9": {
+     "file": "kim-2026122518-f009-53ea27c2.kimr",
+     "bytes": 2176726,
+     "missing": [],
+     "fields": 47
+    },
+    "12": {
+     "file": "kim-2026122518-f012-4c833042.kimr",
+     "bytes": 2172019,
+     "missing": [],
+     "fields": 47
+    },
+    "15": {
+     "file": "kim-2026122518-f015-1b7341c5.kimr",
+     "bytes": 2180162,
+     "missing": [],
+     "fields": 47
+    },
+    "18": {
+     "file": "kim-2026122518-f018-225393e2.kimr",
+     "bytes": 2199370,
+     "missing": [],
+     "fields": 47
+    },
+    "21": {
+     "file": "kim-2026122518-f021-5afc5681.kimr",
+     "bytes": 2207480,
+     "missing": [],
+     "fields": 47
+    },
+    "24": {
+     "file": "kim-2026122518-f024-b1dca550.kimr",
+     "bytes": 2210047,
+     "missing": [],
+     "fields": 47
+    },
+    "27": {
+     "file": "kim-2026122518-f027-2723cfb9.kimr",
+     "bytes": 2209345,
+     "missing": [],
+     "fields": 47
+    },
+    "30": {
+     "file": "kim-2026122518-f030-7853e620.kimr",
+     "bytes": 2204442,
+     "missing": [],
+     "fields": 47
+    },
+    "33": {
+     "file": "kim-2026122518-f033-c17d7c69.kimr",
+     "bytes": 2189534,
+     "missing": [],
+     "fields": 47
+    },
+    "36": {
+     "file": "kim-2026122518-f036-fcc7d6d3.kimr",
+     "bytes": 2174529,
+     "missing": [],
+     "fields": 47
+    },
+    "39": {
+     "file": "kim-2026122518-f039-b74f6b0e.kimr",
+     "bytes": 2169704,
+     "missing": [],
+     "fields": 47
+    }
+   },
+   "complete": false
+  },
+  {
+   "cycle": "2026122512",
+   "tag": "kim-2026122512",
+   "first": 6,
+   "leads": {
+    "6": {
+     "file": "kim-2026122512-f006-eefef495.kimr",
+     "bytes": 2171133,
+     "missing": [],
+     "fields": 47
+    },
+    "9": {
+     "file": "kim-2026122512-f009-44f57a0b.kimr",
+     "bytes": 2196179,
+     "missing": [],
+     "fields": 47
+    },
+    "12": {
+     "file": "kim-2026122512-f012-6b4d4e20.kimr",
+     "bytes": 2204984,
+     "missing": [],
+     "fields": 47
+    },
+    "15": {
+     "file": "kim-2026122512-f015-3808b35e.kimr",
+     "bytes": 2193906,
+     "missing": [],
+     "fields": 47
+    },
+    "18": {
+     "file": "kim-2026122512-f018-f1374189.kimr",
+     "bytes": 2182481,
+     "missing": [],
+     "fields": 47
+    },
+    "21": {
+     "file": "kim-2026122512-f021-60458e2b.kimr",
+     "bytes": 2185006,
+     "missing": [],
+     "fields": 47
+    },
+    "24": {
+     "file": "kim-2026122512-f024-408a8b06.kimr",
+     "bytes": 2200857,
+     "missing": [],
+     "fields": 47
+    },
+    "27": {
+     "file": "kim-2026122512-f027-86a2adb9.kimr",
+     "bytes": 2208103,
+     "missing": [],
+     "fields": 47
+    },
+    "30": {
+     "file": "kim-2026122512-f030-0e7e3466.kimr",
+     "bytes": 2209594,
+     "missing": [],
+     "fields": 47
+    },
+    "36": {
+     "file": "kim-2026122512-f036-3f056fad.kimr",
+     "bytes": 2204928,
+     "missing": [],
+     "fields": 47
+    },
+    "39": {
+     "file": "kim-2026122512-f039-404cb6e1.kimr",
+     "bytes": 2193588,
+     "missing": [],
+     "fields": 47
+    },
+    "42": {
+     "file": "kim-2026122512-f042-1438452d.kimr",
+     "bytes": 2177709,
+     "missing": [],
+     "fields": 47
+    },
+    "45": {
+     "file": "kim-2026122512-f045-239411e5.kimr",
+     "bytes": 2176145,
+     "missing": [],
+     "fields": 47
+    },
+    "48": {
+     "file": "kim-2026122512-f048-f2b751ac.kimr",
+     "bytes": 2185428,
+     "missing": [],
+     "fields": 47
+    },
+    "33": {
+     "file": "kim-2026122512-f033-ee554e29.kimr",
+     "bytes": 2210877,
+     "missing": [],
+     "fields": 47
+    }
+   },
+   "complete": true
+  }
+ ],
+ "updated": "2026-12-26T15:24:13+00:00",
+ "usage": {
+  "day": "2026-12-27",
+  "bytes": 4900000000
+ },
+ "retired": []
+}
